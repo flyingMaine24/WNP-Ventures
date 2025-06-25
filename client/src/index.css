@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(46, 42%, 93%);
+  --foreground: hsl(207, 43%, 15%);
+  --muted: hsl(46, 42%, 90%);
+  --muted-foreground: hsl(215, 16%, 47%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(207, 43%, 15%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(207, 43%, 15%);
+  --border: hsl(207, 43%, 90%);
+  --input: hsl(207, 43%, 90%);
+  --primary: hsl(19, 69%, 38%);
+  --primary-foreground: hsl(46, 42%, 93%);
+  --secondary: hsl(46, 42%, 90%);
+  --secondary-foreground: hsl(207, 43%, 15%);
+  --accent: hsl(46, 42%, 90%);
+  --accent-foreground: hsl(207, 43%, 15%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(207, 43%, 15%);
+  --radius: 0.5rem;
+  
+  /* Custom WNP Ventures colors */
+  --navy: hsl(207, 43%, 15%);
+  --cream: hsl(46, 42%, 93%);
+  --rust: hsl(19, 69%, 38%);
+  --warm-gray: hsl(215, 16%, 47%);
+}
+
+.dark {
+  --background: hsl(207, 43%, 15%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(207, 43%, 20%);
+  --muted-foreground: hsl(215, 16%, 65%);
+  --popover: hsl(207, 43%, 15%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(207, 43%, 15%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(207, 43%, 20%);
+  --input: hsl(207, 43%, 20%);
+  --primary: hsl(19, 69%, 38%);
+  --primary-foreground: hsl(46, 42%, 93%);
+  --secondary: hsl(207, 43%, 20%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(207, 43%, 20%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62%, 30%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(215, 16%, 65%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.8s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideInRight {
+    from { opacity: 0; transform: translateX(30px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+}
+
+/* Custom color utilities */
+.bg-navy { background-color: var(--navy); }
+.bg-cream { background-color: var(--cream); }
+.bg-rust { background-color: var(--rust); }
+.text-navy { color: var(--navy); }
+.text-cream { color: var(--cream); }
+.text-rust { color: var(--rust); }
+.text-warm-gray { color: var(--warm-gray); }
+.border-navy { border-color: var(--navy); }
+.border-cream { border-color: var(--cream); }
+.border-rust { border-color: var(--rust); }
