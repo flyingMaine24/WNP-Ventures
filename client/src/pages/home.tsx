@@ -25,34 +25,13 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       {/* Header */}
       <header className="bg-white border-b border-gray-100 sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-6 lg:px-8">
-          <div className="flex justify-between items-center py-6">
-            <div className="flex-shrink-0">
-              <img 
-                src={wnpLogo} 
-                alt="WNP Ventures" 
-                className="h-16 w-auto"
-              />
-            </div>
-            
-            <nav className="hidden md:flex space-x-8">
-              <button
-                onClick={() => scrollToSection(aboutRef)}
-                className="text-gray-600 hover:text-navy transition-colors duration-200 font-medium"
-              >
-                About
-              </button>
-              <button
-                onClick={() => scrollToSection(contactRef)}
-                className="text-gray-600 hover:text-navy transition-colors duration-200 font-medium"
-              >
-                Contact
-              </button>
-            </nav>
-
-            <button className="md:hidden p-2 text-navy">
-              <Menu className="w-6 h-6" />
-            </button>
+        <div className="w-full px-6 lg:px-8">
+          <div className="flex justify-center items-center py-8">
+            <img 
+              src={wnpLogo} 
+              alt="WNP Ventures" 
+              className="h-24 w-auto max-w-full"
+            />
           </div>
         </div>
       </header>
