@@ -37,17 +37,17 @@ export default function Home() {
       </header>
 
       {/* Hero Section */}
-      <section className="py-24 lg:py-32">
+      <section className="py-16 lg:py-20">
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
           <div className="text-center">
-            <h2 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-navy leading-tight mb-8">
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-navy leading-tight mb-6">
               We Build Brands for the{' '}
               <span className="text-rust">Curious</span>, the{' '}
               <span className="text-rust">Casual</span>, and the{' '}
               <span className="text-rust">Courageously Not Pro</span>.
             </h2>
             
-            <p className="text-xl sm:text-2xl text-gray-600 leading-relaxed mb-12 max-w-4xl mx-auto">
+            <p className="text-lg sm:text-xl text-gray-600 leading-relaxed mb-10 max-w-4xl mx-auto">
               WNP Ventures is a tech-enabled brand studio creating digital tools, content, and lifestyle experiences for modern hobbyists.
             </p>
             
