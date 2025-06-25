@@ -31,7 +31,7 @@ export default function Home() {
               <img 
                 src={wnpLogo} 
                 alt="WNP Ventures" 
-                className="h-10 w-auto"
+                className="h-16 w-auto"
               />
             </div>
             
@@ -180,7 +180,7 @@ export default function Home() {
               <img 
                 src={wnpLogo} 
                 alt="WNP Ventures" 
-                className="h-8 w-auto mb-2 brightness-0 invert"
+                className="h-12 w-auto mb-2 brightness-0 invert"
               />
               <p className="text-cream/70">Tech-enabled brand studio</p>
             </div>
