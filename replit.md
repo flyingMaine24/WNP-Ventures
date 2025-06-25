@@ -1,8 +1,8 @@
-# Rest Express App
+# WNP Ventures Landing Page
 
 ## Overview
 
-This is a full-stack web application built with a React frontend and Express.js backend. The application features a modern UI built with shadcn/ui components and Tailwind CSS, with a PostgreSQL database managed through Drizzle ORM. The primary functionality appears to be a contact form system, though the architecture is designed to support additional features.
+This is a full-stack web application built with a React frontend and Express.js backend, serving as the landing page for WNP Ventures - a tech-enabled brand studio. The application features a vibrant, personality-driven design built with shadcn/ui components and Tailwind CSS, with a PostgreSQL database managed through Drizzle ORM. The primary functionality includes a contact form system and showcases the brand's philosophy of building for hobbyists who embrace the journey over perfection.
 
 ## System Architecture
 

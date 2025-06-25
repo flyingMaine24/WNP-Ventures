@@ -29,6 +29,9 @@
   --cream: hsl(46, 42%, 93%);
   --rust: hsl(19, 69%, 38%);
   --warm-gray: hsl(215, 16%, 47%);
+  --electric-blue: hsl(210, 100%, 60%);
+  --sunset-orange: hsl(25, 95%, 65%);
+  --forest-green: hsl(140, 60%, 45%);
 }
 
 .dark {
@@ -84,6 +87,18 @@
     animation: slideInRight 0.8s ease-out;
   }
 
+  .animate-bounce-in {
+    animation: bounceIn 1s ease-out;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite alternate;
+  }
+
   @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
@@ -97,6 +112,23 @@
   @keyframes slideInRight {
     from { opacity: 0; transform: translateX(30px); }
     to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes bounceIn {
+    0% { opacity: 0; transform: scale(0.3); }
+    50% { opacity: 1; transform: scale(1.05); }
+    70% { transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulseGlow {
+    0% { box-shadow: 0 0 20px rgba(163, 71, 30, 0.3); }
+    100% { box-shadow: 0 0 40px rgba(163, 71, 30, 0.6); }
   }
 }
 
