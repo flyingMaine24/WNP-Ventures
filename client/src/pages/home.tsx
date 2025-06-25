@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import ContactForm from "@/components/contact-form";
+import wnpLogo from "@assets/WNP Ventures Transparent Logo_1750883179510.png";
 import { 
   Mail, 
   ExternalLink,
@@ -27,9 +28,11 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
           <div className="flex justify-between items-center py-6">
             <div className="flex-shrink-0">
-              <h1 className="text-2xl font-bold text-navy">
-                WNP Ventures
-              </h1>
+              <img 
+                src={wnpLogo} 
+                alt="WNP Ventures" 
+                className="h-10 w-auto"
+              />
             </div>
             
             <nav className="hidden md:flex space-x-8">
@@ -174,7 +177,11 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8 items-center">
             <div>
-              <h4 className="text-2xl font-bold mb-2">WNP Ventures</h4>
+              <img 
+                src={wnpLogo} 
+                alt="WNP Ventures" 
+                className="h-8 w-auto mb-2 brightness-0 invert"
+              />
               <p className="text-cream/70">Tech-enabled brand studio</p>
             </div>
             
