@@ -80,31 +80,31 @@ export default function Home() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <Card className="bg-white p-8 border border-gray-200 hover:shadow-lg transition-shadow duration-300">
-              <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6">
+            <Card className="bg-white p-8 border border-gray-200 hover:shadow-xl hover:scale-105 hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+              <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6 group-hover:bg-rust/90 transition-colors duration-300">
                 <img src={curiosityIcon} alt="Curiosity" className="w-6 h-6 brightness-0 invert" />
               </div>
-              <h4 className="text-xl font-semibold text-navy mb-4">Curiosity First</h4>
+              <h4 className="text-xl font-semibold text-navy mb-4 group-hover:text-rust transition-colors duration-300">Curiosity First</h4>
               <p className="text-gray-600 leading-relaxed">
                 We build for people who ask "what if?" and follow ideas even when they're still messy, unproven, or just plain fun.
               </p>
             </Card>
 
-            <Card className="bg-white p-8 border border-gray-200 hover:shadow-lg transition-shadow duration-300">
-              <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6">
+            <Card className="bg-white p-8 border border-gray-200 hover:shadow-xl hover:scale-105 hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+              <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6 group-hover:bg-rust/90 transition-colors duration-300">
                 <img src={progressIcon} alt="Progress" className="w-6 h-6 brightness-0 invert" />
               </div>
-              <h4 className="text-xl font-semibold text-navy mb-4">Progress Over Perfection</h4>
+              <h4 className="text-xl font-semibold text-navy mb-4 group-hover:text-rust transition-colors duration-300">Progress Over Perfection</h4>
               <p className="text-gray-600 leading-relaxed">
                 Every expert was once a beginner. We embrace the learning curves, the prototypes, and the joy of simply getting better.
               </p>
             </Card>
 
-            <Card className="bg-white p-8 border border-gray-200 hover:shadow-lg transition-shadow duration-300">
-              <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6">
+            <Card className="bg-white p-8 border border-gray-200 hover:shadow-xl hover:scale-105 hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+              <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6 group-hover:bg-rust/90 transition-colors duration-300">
                 <img src={techIcon} alt="Technology" className="w-6 h-6 brightness-0 invert" />
               </div>
-              <h4 className="text-xl font-semibold text-navy mb-4">Tech-Enabled Joy</h4>
+              <h4 className="text-xl font-semibold text-navy mb-4 group-hover:text-rust transition-colors duration-300">Tech-Enabled Joy</h4>
               <p className="text-gray-600 leading-relaxed">
                 We use technology to unlock—not complicate—the things people love. Our tools make hobbies more accessible, social, and creative.
               </p>
