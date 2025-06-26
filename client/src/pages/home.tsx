@@ -48,7 +48,7 @@ export default function Home() {
             </h2>
             
             <p className="text-lg sm:text-xl text-gray-600 leading-relaxed mb-10 max-w-4xl mx-auto">
-              WNP Ventures is a tech-enabled brand studio creating digital tools, content, and lifestyle experiences for modern hobbyists.
+              WNP Ventures is a tech-enabled brand studio exploring new ways to build lifestyle products, tools, and experiences for modern hobbyists — starting with what we know and love.
             </p>
             
             <Button
@@ -56,7 +56,7 @@ export default function Home() {
               className="bg-rust hover:bg-rust/90 text-cream px-8 py-4 text-lg font-semibold"
               onClick={() => window.open('mailto:info@wnpventures.com')}
             >
-              Get in Touch
+              Let's Build Something New
               <ChevronRight className="w-5 h-5 ml-2" />
             </Button>
           </div>
@@ -71,8 +71,11 @@ export default function Home() {
               Our Philosophy
             </h3>
             
+            <p className="text-xl text-gray-600 leading-relaxed max-w-4xl mx-auto mb-8">
+              WNP Ventures LLC was founded to explore the intersection of curiosity, creativity, and technology. We build from the belief that hobbies aren't just side interests — they're where ideas grow, identities evolve, and communities thrive.
+            </p>
             <p className="text-xl text-gray-600 leading-relaxed max-w-4xl mx-auto">
-              WNP Ventures LLC creates digital tools, content, and lifestyle experiences for modern hobbyists who embrace the journey over perfection. We believe the best adventures happen when you're courageously not pro.
+              We believe hobbies are where bold ideas take shape — not when you're perfect, but when you're just passionate enough to start.
             </p>
           </div>
 
@@ -83,7 +86,7 @@ export default function Home() {
               </div>
               <h4 className="text-xl font-semibold text-navy mb-4">Curiosity First</h4>
               <p className="text-gray-600 leading-relaxed">
-                We build for people who ask "what if?" and aren't afraid to try something new, even if they might not be good at it yet.
+                We build for people who ask "what if?" and follow ideas even when they're still messy, unproven, or just plain fun.
               </p>
             </Card>
 
@@ -91,9 +94,9 @@ export default function Home() {
               <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6">
                 <div className="w-6 h-6 bg-white rounded-full"></div>
               </div>
-              <h4 className="text-xl font-semibold text-navy mb-4">Progress over Perfection</h4>
+              <h4 className="text-xl font-semibold text-navy mb-4">Progress Over Perfection</h4>
               <p className="text-gray-600 leading-relaxed">
-                Every expert was once a beginner. We celebrate the messy middle, the learning curves, and the joy of getting a little better each day.
+                Every expert was once a beginner. We embrace the learning curves, the prototypes, and the joy of simply getting better.
               </p>
             </Card>
 
@@ -103,7 +106,7 @@ export default function Home() {
               </div>
               <h4 className="text-xl font-semibold text-navy mb-4">Tech-Enabled Joy</h4>
               <p className="text-gray-600 leading-relaxed">
-                We use technology to remove barriers, not create them. Our tools make hobbies more accessible, fun, and connected.
+                We use technology to unlock—not complicate—the things people love. Our tools make hobbies more accessible, social, and creative.
               </p>
             </Card>
           </div>
@@ -115,11 +118,11 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <h3 className="text-4xl sm:text-5xl font-bold text-navy mb-6">
-              Ready to Start Something New?
+              Ready to Build Something Worth Sharing?
             </h3>
             
             <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
-              Whether you have a hobby-focused brand idea or want to collaborate, we'd love to hear from you.
+              Whether you've got a hobby-fueled brand idea, an interest in collaborating, or just want to connect — we'd love to hear from you.
             </p>
           </div>
           
