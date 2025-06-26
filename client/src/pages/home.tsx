@@ -154,27 +154,26 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-navy text-cream py-12">
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-8">
-            <div>
-              <img 
-                src={wnpLogo} 
-                alt="WNP Ventures" 
-                className="h-24 w-auto mb-2 brightness-0 invert"
-              />
-              <p className="text-cream/70">Tech-enabled brand studio</p>
-            </div>
+          <div className="text-center">
+            <img 
+              src={wnpLogo} 
+              alt="WNP Ventures" 
+              className="h-24 w-auto mx-auto mb-4 brightness-0 invert"
+            />
             
-            <div className="text-center md:text-right">
-              <p className="text-cream/70 text-sm">
-                © 2025 WNP Ventures LLC
+            <p className="text-cream/80 text-sm mb-2">
+              WNP Ventures LLC · Tech-enabled brand studio · Based in Metro Atlanta
+            </p>
+            
+            <p className="text-cream/60 text-xs mb-6">
+              © 2025 WNP Ventures LLC — All rights reserved
+            </p>
+            
+            <div className="border-t border-cream/20 pt-6">
+              <p className="text-cream/50 text-sm">
+                Building brands for the curious, the casual, and the courageously not pro.
               </p>
             </div>
-          </div>
-          
-          <div className="border-t border-cream/20 mt-8 pt-8 text-center">
-            <p className="text-cream/50 text-sm">
-              Building brands for the curious, the casual, and the courageously not pro.
-            </p>
           </div>
         </div>
       </footer>
