@@ -110,30 +110,6 @@ export default function Home() {
               </p>
             </Card>
           </div>
-          
-          {/* Brand Spotlight */}
-          <div className="mt-20 text-center">
-            <div className="max-w-3xl mx-auto">
-              <div className="bg-navy/5 border border-navy/10 rounded-2xl p-8 md:p-12">
-                <h4 className="text-2xl md:text-3xl font-bold text-navy mb-4">
-                  First Up
-                </h4>
-                <div className="flex items-center justify-center mb-6">
-                  <div className="w-12 h-1 bg-rust rounded-full"></div>
-                </div>
-                <h5 className="text-xl md:text-2xl font-semibold text-rust mb-4">
-                  Not Pros Golf
-                </h5>
-                <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                  Our first brand venture celebrating the joy of golf for everyone who's not trying to go pro. 
-                  Because the best rounds happen when you're just having fun.
-                </p>
-                <div className="inline-flex items-center px-4 py-2 bg-navy/10 text-navy rounded-full text-sm font-medium">
-                  Launching Soon
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 
