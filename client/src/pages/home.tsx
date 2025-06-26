@@ -6,9 +6,6 @@ import wnpLogo from "@assets/WNP Ventures Transparent Logo_1750883179510.png";
 import { 
   Mail, 
   ExternalLink,
-  Twitter,
-  Linkedin,
-  Instagram,
   Menu,
   ChevronRight
 } from "lucide-react";
@@ -157,46 +154,19 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-navy text-cream py-12">
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-8 items-center">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-8">
             <div>
               <img 
                 src={wnpLogo} 
                 alt="WNP Ventures" 
-                className="h-12 w-auto mb-2 brightness-0 invert"
+                className="h-24 w-auto mb-2 brightness-0 invert"
               />
               <p className="text-cream/70">Tech-enabled brand studio</p>
             </div>
             
-            <div className="text-center">
-              <div className="flex justify-center space-x-6">
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="text-cream/70 hover:text-cream hover:bg-cream/10"
-                >
-                  <Twitter className="w-5 h-5" />
-                </Button>
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="text-cream/70 hover:text-cream hover:bg-cream/10"
-                >
-                  <Linkedin className="w-5 h-5" />
-                </Button>
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="text-cream/70 hover:text-cream hover:bg-cream/10"
-                >
-                  <Instagram className="w-5 h-5" />
-                </Button>
-              </div>
-            </div>
-            
             <div className="text-center md:text-right">
               <p className="text-cream/70 text-sm">
-                © 2025 WNP Ventures LLC<br />
-                Douglasville, Georgia
+                © 2025 WNP Ventures LLC
               </p>
             </div>
           </div>
