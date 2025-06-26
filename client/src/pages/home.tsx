@@ -54,7 +54,7 @@ export default function Home() {
             <Button
               size="lg"
               className="bg-rust hover:bg-rust/90 text-cream px-8 py-4 text-lg font-semibold"
-              onClick={() => window.open('mailto:info@wnpventures.com')}
+              onClick={() => scrollToSection(contactRef)}
             >
               Let's Build Something New
               <ChevronRight className="w-5 h-5 ml-2" />
