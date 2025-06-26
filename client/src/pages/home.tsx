@@ -68,7 +68,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <h3 className="text-4xl sm:text-5xl font-bold text-navy mb-6">
-              Our Philosophy
+              What Drives Us
             </h3>
             
             <p className="text-xl text-gray-600 leading-relaxed max-w-4xl mx-auto mb-8">
