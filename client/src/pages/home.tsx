@@ -30,7 +30,7 @@ export default function Home() {
             <img 
               src={wnpLogo} 
               alt="WNP Ventures" 
-              className="h-20 sm:h-24 md:h-32 lg:h-40 w-auto max-w-[90%]"
+              className="h-24 sm:h-32 md:h-40 lg:h-48 xl:h-56 w-auto max-w-[90%]"
             />
           </div>
         </div>
