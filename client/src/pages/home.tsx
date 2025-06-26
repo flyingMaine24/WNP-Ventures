@@ -158,7 +158,7 @@ export default function Home() {
             <img 
               src={wnpLogo} 
               alt="WNP Ventures" 
-              className="h-24 w-auto mx-auto mb-4 brightness-0 invert"
+              className="h-32 sm:h-40 md:h-48 w-auto mx-auto mb-4 brightness-0 invert"
             />
             
             <p className="text-cream/80 text-sm mb-2">
