@@ -82,7 +82,7 @@ export default function Home() {
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="bg-white p-8 border border-gray-200 hover:shadow-lg transition-shadow duration-300">
               <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6">
-                <img src={curiosityIcon} alt="Curiosity" className="w-6 h-6" />
+                <img src={curiosityIcon} alt="Curiosity" className="w-6 h-6 brightness-0 invert" />
               </div>
               <h4 className="text-xl font-semibold text-navy mb-4">Curiosity First</h4>
               <p className="text-gray-600 leading-relaxed">
@@ -92,7 +92,7 @@ export default function Home() {
 
             <Card className="bg-white p-8 border border-gray-200 hover:shadow-lg transition-shadow duration-300">
               <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6">
-                <img src={progressIcon} alt="Progress" className="w-6 h-6" />
+                <img src={progressIcon} alt="Progress" className="w-6 h-6 brightness-0 invert" />
               </div>
               <h4 className="text-xl font-semibold text-navy mb-4">Progress Over Perfection</h4>
               <p className="text-gray-600 leading-relaxed">
@@ -102,7 +102,7 @@ export default function Home() {
 
             <Card className="bg-white p-8 border border-gray-200 hover:shadow-lg transition-shadow duration-300">
               <div className="w-12 h-12 bg-rust rounded-lg flex items-center justify-center mb-6">
-                <img src={techIcon} alt="Technology" className="w-6 h-6" />
+                <img src={techIcon} alt="Technology" className="w-6 h-6 brightness-0 invert" />
               </div>
               <h4 className="text-xl font-semibold text-navy mb-4">Tech-Enabled Joy</h4>
               <p className="text-gray-600 leading-relaxed">
