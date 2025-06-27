@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import ContactForm from "@/components/contact-form";
+import ContactForm from "@/components/forms/ContactForm";
 import wnpLogo from "@assets/WNP Ventures Transparent Logo_1750883179510.png";
 import curiosityIcon from "@assets/image_1750901292722.png";
 import progressIcon from "@assets/image_1750901401944.png";
