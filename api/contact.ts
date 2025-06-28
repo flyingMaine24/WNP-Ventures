@@ -1,28 +1,32 @@
-import { NextRequest, NextResponse } from "next/server";
-import { ServerClient } from "postmark";
+// api/contact.ts (Vercel-compatible)
+import type { VercelRequest, VercelResponse } from '@vercel/node';
+import postmark from 'postmark';
 
-const postmark = new ServerClient(process.env.POSTMARK_API_KEY!);
+const client = new postmark.ServerClient(process.env.POSTMARK_API_KEY!);
 
-export async function POST(req: NextRequest) {
+export default async function handler(req: VercelRequest, res: VercelResponse) {
+  if (req.method !== "POST") {
+    return res.status(405).json({ error: "Method Not Allowed" });
+  }
+
+  const { name, email, message } = req.body;
+
+  if (!name || !email || !message) {
+    return res.status(400).json({ error: "Missing required fields" });
+  }
+
   try {
-    const body = await req.json();
-    const { name, email, message } = body;
-
-    if (!name || !email || !message) {
-      return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
-    }
-
-    await postmark.sendEmail({
-      From: "info@wnpventures.com",           // Verified sender
-      To: "info@wnpventures.com",             // Receiver (could also forward to another inbox)
+    await client.sendEmail({
+      From: "info@wnpventures.com",
+      To: "info@wnpventures.com",
       Subject: `New Contact from ${name}`,
       TextBody: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
-      MessageStream: "transactional",         // ✅ You're using the transactional stream
+      MessageStream: "transactional",
     });
 
-    return NextResponse.json({ success: true });
-  } catch (err) {
-    console.error("Error in /api/contact:", err);
-    return NextResponse.json({ error: "Internal Server Error" }, { status: 500 });
+    return res.status(200).json({ success: true });
+  } catch (error: any) {
+    console.error("Postmark Error:", error);
+    return res.status(500).json({ error: "Internal Server Error" });
   }
 }
