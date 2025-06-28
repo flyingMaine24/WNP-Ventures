@@ -1,22 +1,25 @@
-// api/contact.ts (Vercel-compatible)
-import type { VercelRequest, VercelResponse } from '@vercel/node';
-import postmark from 'postmark';
+import { NextRequest, NextResponse } from "next/server";
+import { ServerClient } from "postmark";
 
-const client = new postmark.ServerClient(process.env.POSTMARK_API_KEY!);
-
-export default async function handler(req: VercelRequest, res: VercelResponse) {
-  if (req.method !== "POST") {
-    return res.status(405).json({ error: "Method Not Allowed" });
-  }
-
-  const { name, email, message } = req.body;
-
-  if (!name || !email || !message) {
-    return res.status(400).json({ error: "Missing required fields" });
-  }
-
+export async function POST(req: NextRequest) {
   try {
-    await client.sendEmail({
+    const body = await req.json();
+    const { name, email, message } = body;
+
+    if (!name || !email || !message) {
+      console.warn("Missing fields:", { name, email, message });
+      return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
+    }
+
+    const postmarkApiKey = process.env.POSTMARK_API_KEY;
+    if (!postmarkApiKey) {
+      console.error("POSTMARK_API_KEY is not defined");
+      return NextResponse.json({ error: "Server configuration error" }, { status: 500 });
+    }
+
+    const postmark = new ServerClient(postmarkApiKey);
+
+    const sendResult = await postmark.sendEmail({
       From: "info@wnpventures.com",
       To: "info@wnpventures.com",
       Subject: `New Contact from ${name}`,
@@ -24,9 +27,11 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       MessageStream: "transactional",
     });
 
-    return res.status(200).json({ success: true });
-  } catch (error: any) {
-    console.error("Postmark Error:", error);
-    return res.status(500).json({ error: "Internal Server Error" });
+    console.log("Postmark send result:", sendResult);
+
+    return NextResponse.json({ success: true });
+  } catch (err) {
+    console.error("Contact API crashed:", err);
+    return NextResponse.json({ error: "Internal Server Error" }, { status: 500 });
   }
 }
