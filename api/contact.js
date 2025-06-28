@@ -1,15 +1,21 @@
-import { NextRequest, NextResponse } from "next/server";
 import { ServerClient } from "postmark";
 
 const postmark = new ServerClient(process.env.POSTMARK_API_KEY);
 
-export async function POST(req) {
+/**
+ * @param {import('@vercel/node').VercelRequest} req
+ * @param {import('@vercel/node').VercelResponse} res
+ */
+export default async function handler(req, res) {
+  if (req.method !== "POST") {
+    return res.status(405).json({ error: "Method Not Allowed" });
+  }
+
   try {
-    const body = await req.json();
-    const { name, email, message } = body;
+    const { name, email, message } = req.body;
 
     if (!name || !email || !message) {
-      return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
+      return res.status(400).json({ error: "Missing required fields" });
     }
 
     await postmark.sendEmail({
@@ -20,9 +26,9 @@ export async function POST(req) {
       MessageStream: "transactional",
     });
 
-    return NextResponse.json({ success: true });
+    return res.status(200).json({ success: true });
   } catch (err) {
     console.error("Error in /api/contact:", err);
-    return NextResponse.json({ error: "Internal Server Error" }, { status: 500 });
+    return res.status(500).json({ error: "Internal Server Error" });
   }
 }
