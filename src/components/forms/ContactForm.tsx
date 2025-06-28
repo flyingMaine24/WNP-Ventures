@@ -20,7 +20,6 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { useToast } from "@/hooks/use-toast";
-import { apiRequest } from "@/lib/queryClient";
 import { insertContactSchema } from "@shared/schema";
 import { Loader2, Send, CheckCircle, Clock } from "lucide-react";
 import { z } from "zod";
@@ -41,7 +40,7 @@ export default function ContactForm() {
     if (showSuccessModal) {
       const timer = setTimeout(() => {
         setShowSuccessModal(false);
-      }, 20000); // Auto-close after 20 seconds
+      }, 20000);
       return () => clearTimeout(timer);
     }
   }, [showSuccessModal]);
@@ -57,13 +56,27 @@ export default function ContactForm() {
 
   const contactMutation = useMutation({
     mutationFn: async (data: FormData) => {
-      const response = await apiRequest("POST", "/api/contact", data);
+      console.log("Sending form data:", data);
+
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(data),
+      });
+
+      console.log("Response status:", response.status);
+      const result = await response.json();
+      console.log("Response body:", result);
+
       if (!response.ok) {
-        throw new Error("Failed to send message");
+        throw new Error(result?.error || "Failed to send message");
       }
-      return response.json();
+
+      return result;
     },
-    onSuccess: (data) => {
+    onSuccess: () => {
       setShowSuccessModal(true);
       form.reset();
     },
@@ -83,7 +96,6 @@ export default function ContactForm() {
 
   return (
     <>
-      {/* Success Modal */}
       <Dialog open={showSuccessModal} onOpenChange={setShowSuccessModal}>
         <DialogContent className="sm:max-w-md">
           <DialogHeader className="text-center">
@@ -115,7 +127,6 @@ export default function ContactForm() {
         </DialogContent>
       </Dialog>
 
-      {/* Contact Form */}
       <div>
         <div className="w-16 h-16 bg-navy/20 rounded-lg flex items-center justify-center mx-auto mb-4">
           <Send className="w-8 h-8 text-navy" />
@@ -142,7 +153,6 @@ export default function ContactForm() {
                 </FormItem>
               )}
             />
-
             <FormField
               control={form.control}
               name="email"
@@ -160,7 +170,6 @@ export default function ContactForm() {
                 </FormItem>
               )}
             />
-
             <FormField
               control={form.control}
               name="message"
@@ -178,7 +187,6 @@ export default function ContactForm() {
                 </FormItem>
               )}
             />
-
             <Button
               type="submit"
               disabled={contactMutation.isPending}
